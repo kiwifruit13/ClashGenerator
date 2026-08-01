@@ -1,0 +1,46 @@
+proxies: 
+- name: 节点1
+  type: hysteria
+  server: 2001:bc8:32d7:17b::2
+  port: '11000'
+  auth_str: dongtaiwang.com
+  up: 100
+  down: 100
+  fast-open: true
+  protocol: udp
+  sni: apple.com
+  skip-cert-verify: true
+  alpn:
+    - h3
+  recv_window_conn: 69206016
+  recv-window: 276824064
+- name: 节点2
+  type: hysteria
+  server: 62.210.70.191
+  port: '23556'
+  auth_str: github.com/Alvin9999-newpac/fanqiang
+  up: 100
+  down: 100
+  fast-open: true
+  protocol: udp
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+    - h3
+  recv_window_conn: 57671680
+  recv-window: 230686720
+- name: 节点3
+  type: hysteria
+  server: 5.83.129.90
+  port: '54177'
+  auth_str: dongtaiwang.com
+  up: 100
+  down: 100
+  fast-open: true
+  protocol: udp
+  sni: apple.com
+  skip-cert-verify: true
+  alpn:
+    - h3
+  recv_window_conn: 57671680
+  recv-window: 230686720

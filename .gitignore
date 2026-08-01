@@ -1,0 +1,26 @@
+# 敏感文件
+.env
+
+# 构建产物（通过 Releases 发布）
+ClashGenerator.exe
+dist/
+build/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
